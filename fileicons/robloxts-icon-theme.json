@@ -1,0 +1,34 @@
+{
+  "iconDefinitions": {
+    "_folder": { "iconPath": "../icons/Folder.png" },
+
+    "_module_ts": { "iconPath": "../icons/ModuleScript.png" },
+    "_client_ts": { "iconPath": "../icons/PlayerScript.png" },
+    "_server_ts": { "iconPath": "../icons/Script.png" },
+
+    "_shared_folder": { "iconPath": "../icons/ReplicatedStorage.png" },
+    "_server_folder": { "iconPath": "../icons/ServerScriptService.png" },
+    "_client_folder": { "iconPath": "../icons/StarterPlayerScripts.png" }
+  },
+
+  "folder": "_folder",
+  "folderExpanded": "_folder",
+
+  "folderNames": {
+    "shared": "_shared_folder",
+    "server": "_server_folder",
+    "client": "_client_folder"
+  },
+
+  "folderNamesExpanded": {
+    "shared": "_shared_folder",
+    "server": "_server_folder",
+    "client": "_client_folder"
+  },
+
+  "fileExtensions": {
+    "server.ts": "_server_ts",
+    "client.ts": "_client_ts",
+    "ts": "_module_ts"
+  }
+}

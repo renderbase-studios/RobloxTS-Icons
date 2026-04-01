@@ -1,0 +1,21 @@
+{
+  "name": "robloxts-icons",
+  "displayName": "RobloxTS Icons",
+  "description": "File icons that match the style of Roblox Studio made for RobloxTS with Vanilla 3 icons.",
+  "version": "0.1.0",
+  "publisher": "renderbase-studios",
+  "engines": {
+    "vscode": "^1.64.0"
+  },
+  "categories": ["Themes"],
+  "icon": "icons/RobloxTS-Logo.png",
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "RobloxTS-Icons",
+        "label": "RobloxTS Icons",
+        "path": "./fileicons/robloxts-icon-theme.json"
+      }
+    ]
+  }
+}
